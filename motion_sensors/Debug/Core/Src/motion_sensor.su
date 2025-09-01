@@ -1,0 +1,2 @@
+../Core/Src/motion_sensor.c:9:6:motion_sensor_init	16	static
+../Core/Src/motion_sensor.c:19:9:motion_sensor_read	16	static
