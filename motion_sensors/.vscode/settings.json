@@ -1,6 +1,0 @@
-{
-    "files.associations": {
-        "i2c_lcd.h": "c",
-        "app_goal_counter.h": "c"
-    }
-}

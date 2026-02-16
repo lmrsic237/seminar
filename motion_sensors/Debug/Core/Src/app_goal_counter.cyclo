@@ -1,3 +1,0 @@
-../Core/Src/app_goal_counter.c:19:6:app_init	1
-../Core/Src/app_goal_counter.c:49:6:app_loop	7
-../Core/Src/app_goal_counter.c:86:13:update_display	1
