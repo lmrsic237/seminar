@@ -1,0 +1,17 @@
+../Core/Src/goal_counter_single.c:15:20:MotionSensor_Init	1
+../Core/Src/goal_counter_single.c:20:23:MotionSensor_Read	1
+../Core/Src/goal_counter_single.c:30:20:Buzzer_Init	1
+../Core/Src/goal_counter_single.c:35:13:Buzzer_Beep	3
+../Core/Src/goal_counter_single.c:97:20:LCD_DelayMs	1
+../Core/Src/goal_counter_single.c:101:23:LCD_Command	1
+../Core/Src/goal_counter_single.c:103:13:LCD_Init	1
+../Core/Src/goal_counter_single.c:130:13:LCD_Backlight	2
+../Core/Src/goal_counter_single.c:136:13:LCD_Clear	1
+../Core/Src/goal_counter_single.c:142:13:LCD_SetCursor	2
+../Core/Src/goal_counter_single.c:149:13:LCD_SendString	2
+../Core/Src/goal_counter_single.c:156:16:LCD_SendByte	5
+../Core/Src/goal_counter_single.c:171:16:LCD_SendNibble	2
+../Core/Src/goal_counter_single.c:189:13:Display_UpdateScores	1
+../Core/Src/goal_counter_single.c:201:16:GoalSensor_Confirmed	3
+../Core/Src/goal_counter_single.c:207:6:App_Init	1
+../Core/Src/goal_counter_single.c:231:6:App_Loop	5
